@@ -1,0 +1,8 @@
+{
+  "packages": [
+    {
+      "id": "io.github.rimelate.capfitter",
+      "listing": "https://raw.githubusercontent.com/rimelate/CapFitter/vpm/index.json"
+    }
+  ]
+}
